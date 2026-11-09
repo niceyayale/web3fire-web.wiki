@@ -14,6 +14,12 @@ Understand Web3 concepts, compare projects and choose tools - knowledge base ava
 - Available in 22 languages
 - Regularly updated with ecosystem changes
 
+## Guides & References
+
+- **[Web3Fire - Web3 Knowledge Hub FAQ](FAQ)** — This FAQ answers common questions about blockchain, cryptocurrencies, and decentralized applications. It provi
+- **[Web3Fire - Web3 Knowledge Hub — Glossary](Glossary)** — This glossary defines essential Web3 concepts and tools to help you navigate the decentralized web. For a broa
+- **[Web3Fire - Web3 Knowledge Hub — Tools & Use Cases](Tools)** — This page describes the main categories of tools used in the Web3 ecosystem and when each type is useful. It i
+
 ## Technical Articles
 
 ### [Web3 Core Architecture, Practical Use Cases, and Step-by-Step Developer Onboarding Guide](https://github.com/niceyayale/web3fire-web/wiki/web3-core-architecture-practical-use-cases-and-step-by-step-)
