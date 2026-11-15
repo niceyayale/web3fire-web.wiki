@@ -16,7 +16,9 @@ Understand Web3 concepts, compare projects and choose tools - knowledge base ava
 
 ## Guides & References
 
-*Coming soon.*
+- **[Web3Fire - Web3 Knowledge Hub FAQ](FAQ)** — This FAQ answers common questions about blockchain, cryptocurrencies, and decentralized applications. It provi
+- **[Web3Fire - Web3 Knowledge Hub — Glossary](Glossary)** — This glossary defines essential Web3 concepts and tools to help you navigate the decentralized web. For a broa
+- **[Web3Fire - Web3 Knowledge Hub — Tools & Use Cases](Tools)** — This page describes the main categories of tools used in the Web3 ecosystem and when each type is useful. It i
 
 ## Technical Articles
 
