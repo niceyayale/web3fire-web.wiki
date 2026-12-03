@@ -4,7 +4,7 @@
 
 ## About
 
-Understand Web3 concepts, compare projects and choose tools - knowledge base available in 22 languages
+Understand concepts, compare projects, choose tools - Web3 knowledge in 22 languages
 
 ## Features
 

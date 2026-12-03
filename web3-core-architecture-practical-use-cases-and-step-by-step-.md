@@ -75,7 +75,7 @@ A: With structured tutorial guidance, most developers with basic JavaScript know
 
 ## About Web3Fire - Web3 Knowledge Hub
 
-Understand Web3 concepts, compare projects and choose tools - knowledge base available in 22 languages
+Understand concepts, compare projects, choose tools - Web3 knowledge in 22 languages
 
 ## Links
 
